@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright 2026 Phil Schuyler
+# SPDX-License-Identifier: Apache-2.0
 """Summarize recent Cowrie transfer events without modifying evidence."""
 
 from __future__ import annotations

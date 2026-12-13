@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright 2026 Phil Schuyler
+# SPDX-License-Identifier: Apache-2.0
 """Summarize recent public H0neytr4p HTTP and HTTPS request metadata."""
 
 from __future__ import annotations

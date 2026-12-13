@@ -9,8 +9,9 @@ venv/
 tmp/
 
 # Never publish secrets or operator configuration.
-.env
-.env.*
+.env*
+*.env
+*.env.*
 *.key
 *.pem
 *.p12

@@ -1,45 +1,65 @@
 # Acknowledgments
 
-This repository documents independent defensive research and includes original
-read-only reporting helpers. It does not create, maintain, or redistribute the
-honeypot projects listed below. The work is possible because their maintainers
-make these tools available to the security community.
+NorCal Systems Research combines original integration, evidence-preservation,
+reporting, and dashboard work with projects maintained by the open-source
+security community. The projects below are credited because they are deployed
+or materially adapted in the operating research environment. Repositories that
+were only reviewed, rejected, or deferred are intentionally excluded.
 
-## Upstream projects
+## Platform and service capture
 
 - [T-Pot](https://github.com/telekom-security/tpotce), maintained by Deutsche
-  Telekom Security GmbH, provides a multi-honeypot platform and informs the
-  isolated sensor architecture discussed in these field notes.
-- [Cowrie](https://github.com/cowrie/cowrie) provides the SSH and Telnet
-  honeypot whose event and file-transfer records are summarized by the Cowrie
-  reporting helper.
-- [Dionaea](https://github.com/DinoTools/dionaea) provides malware-capture and
-  service-emulation capabilities, including the SMB observations discussed in
-  this repository.
-- [H0neytr4p](https://github.com/pbssubhash/h0neytr4p), originally developed by
-  its upstream maintainers and also distributed through the
-  [T-Pot H0neytr4p package](https://github.com/telekom-security/tpotce/pkgs/container/h0neytr4p),
-  provides the HTTP and HTTPS honeypot data summarized by the corresponding
-  reporting helper.
-- [Heralding](https://github.com/telekom-security/heralding) provides the
-  credential-capture protocol emulation used for contained SMTP and SOCKS5
-  observations.
-- [Conpot](https://github.com/mushorg/conpot) provides the industrial-control
-  system emulation used for contained SNMP observations.
-- [SpiderFoot](https://github.com/smicallef/spiderfoot) provides the OSINT and
-  infrastructure-enrichment framework discussed in the separated
-  reconnaissance design.
-- [CitrixHoneypot](https://github.com/MalwareTech/CitrixHoneypot), also
-  packaged for T-Pot, provides the contained NetScaler/CVE-2019-19781-focused
-  decoy discussed in the expanded VPS sensor set.
-- [ADBHoney](https://github.com/huuck/ADBHoney) provides the Android Debug
-  Bridge honeypot used for contained TCP/5555 observations.
-- [Log4Pot](https://github.com/thomaspatzke/Log4Pot) provides the Log4Shell
-  honeypot used for lookup-string analysis and guarded payload retrieval.
-- [Elastic](https://www.elastic.co/) provides the private search and dashboard
-  components used to visualize normalized event metadata.
+  Telekom Security GmbH, provides the multi-honeypot platform used by the home,
+  European, and Asia-Pacific regional collectors.
+- [Cowrie](https://github.com/cowrie/cowrie) provides SSH and Telnet interaction
+  capture, including credentials, commands, sessions, and file transfers.
+- [Dionaea](https://github.com/DinoTools/dionaea) provides network-service and
+  malware-download capture, including the SMB evidence discussed in these
+  notes.
+- [ADBHoney](https://github.com/huuck/ADBHoney) provides Android Debug Bridge
+  deception and Android payload collection.
+- [Beelzebub](https://github.com/beelzebub-labs/beelzebub) is the foundation of
+  an adapted multi-protocol emulator with protected artifact capture and a
+  private operations view.
+- [OpenCanary](https://github.com/thinkst/opencanary) provides lightweight
+  service deception with retained notification evidence.
+- [PyRDP](https://github.com/GoSecure/pyrdp) provides isolated remote-desktop
+  session capture.
+
+## Web, identity, and exploit-attempt research
+
+- [Krawl](https://github.com/BlessedRebuS/Krawl) is the foundation of the
+  adapted web, identity, AI-service, and exploit-attempt analysis workspace.
+- [NemesIIS detection kit](https://github.com/BLuef0x27/nemesiis-detection-kit)
+  supplied selected alert-only rules that were extended with separate request,
+  body, artifact, and packet capture.
+- [LiveWire honeypot](https://github.com/HelgeSverre/livewire-honeypot) was
+  adapted for bounded web-request bodies, uploaded artifacts,
+  content-addressed retention, and analyst review.
+- [Keycloak](https://github.com/keycloak/keycloak) provides the real identity
+  service placed behind a capture proxy for authentication and token-abuse
+  observation.
+- [Canarytokens](https://github.com/thinkst/canarytokens) provides controlled
+  document, credential, and infrastructure tripwires used in private alerting.
+
+## AI-service and agent observation
+
+- [AgentPot](https://github.com/leifdavisson/agentpot) provides AI-service and
+  Model Context Protocol emulation with structured prompt, tool, and session
+  telemetry.
+- [AgentCapture](https://github.com/Tcotl/AgentCapture) provides a dedicated
+  autonomous-agent deception surface used under constrained operating controls.
+- [AgentProvocateur](https://github.com/HackingLZ/AgentProvocateur) provides a
+  separate multi-protocol AI-agent lure with a private management view.
+
+## Intelligence organization
+
+- [OpenCTI](https://github.com/OpenCTI-Platform/opencti) provides the private
+  threat-intelligence knowledge base that receives sanitized, bounded exports.
 
 Project names and trademarks belong to their respective owners. Inclusion here
-does not imply affiliation, sponsorship, or endorsement. Users should consult
-each upstream repository for its current documentation, license, and security
-guidance.
+does not imply affiliation, sponsorship, endorsement, or responsibility for
+NorCal Systems Research. Each project remains governed by its own license,
+documentation, and security guidance. The repository's Apache 2.0 and CC BY
+4.0 grants apply only to original NorCal Systems Research material. See
+[THIRD_PARTY.md](THIRD_PARTY.md) for the redistribution boundary.

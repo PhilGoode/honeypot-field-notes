@@ -1,5 +1,11 @@
 # Honeypot Field Notes
 
+[NorCal Systems Research](https://philgoode.github.io/) ·
+[Research Blog](https://norcalsystems.org/) ·
+[Public technical overview](https://philgoode.github.io/assets/NorCal_Honeypot_Threat_Intelligence_Sanitized_2026-12-13.pdf) ·
+[Deployed open-source projects](docs/deployed-projects.md) ·
+[Licensing](#licensing)
+
 What actually reaches an exposed SSH, Telnet, SMB, HTTP, or HTTPS service—and
 how can it be studied without turning the sensor into a launch point?
 
@@ -8,33 +14,57 @@ internet-facing honeypots. It combines real traffic measurements, selected
 indicators, short case studies, containment lessons, and small read-only tools
 for turning sensor logs into defensible summaries.
 
+> **Independent research disclosure.** I am an independent private researcher
+> and do not hold professional cybersecurity certifications. This repository
+> reports observations from systems I operate and is shared for defensive
+> education—not as professional security advice. No affiliation with the
+> projects, vendors, hosting providers, or intelligence services referenced
+> here is implied.
+
 > **Defensive research only.** No raw malware, credentials, private sensor
 > addresses, notification secrets, or live infrastructure details are stored
 > here.
 
-## Research snapshot
+## Program snapshot
 
-The figures below combine reviewed September 2026 datasets with two accepted
-metadata-only censuses from October 2026. They are point-in-time snapshots, not
-lifetime totals.
+The figures below describe the working program inventory and one accepted daily
+operating snapshot on December 13, 2026. They are point-in-time measurements,
+not lifetime totals or estimates of unique human attackers.
 
-| Observation | Result |
+| Program measure | Result |
 |---|---:|
-| HTTP and HTTPS request events | **27,935** |
-| Web requests matching configured traps | **845** |
-| Unique Dionaea capture hashes reviewed | **118** |
-| Unique Cowrie transfer hashes reviewed | **17** |
-| Unique hashes across both streams | **135** |
-| CPU architectures in one Cowrie payload set | **5** |
-| Public source IPs in one 48-hour VPS census | **1,901** |
-| Public source IPs in one 72-hour T-Pot census | **2,671** |
+| Active honeypot and deception sensor instances | **114** |
+| Monitored components including passive observers | **124** |
+| Distinct deployment groups | **12** |
+| Validated stages in the snapshot operating cycle | **14 / 14** |
+| Primary source-IP observations in that cycle | **3,846** |
+| Unique file hashes reviewed in that cycle | **50** |
+| Hashes with malicious detections | **24** |
+| Hashes not present in the reputation service | **20** |
 
-The most important lesson was not simply that exposed services receive traffic.
-It was how concentrated and repetitive that traffic can be: a handful of
-sources generated most web requests, while SMB produced many same-sized files
-with different cryptographic hashes.
+The sensor count uses one independently deployed service or decoy virtual
+machine as one instance. Multiple ports owned by the same engine are not counted
+as separate honeypots. Passive observers are reported separately.
 
 [How the measurements were derived](docs/metrics.md)
+
+## Current research areas
+
+- **Multi-service collection:** regional T-Pot deployments and independent
+  service-specific decoys record credentials, commands, sessions, requests,
+  files, and protocol behavior.
+- **Web and identity capture:** an adapted Krawl environment combines
+  alert-only detection with request, response, body, artifact, and bounded
+  packet evidence. A real Keycloak service operates behind a capture proxy.
+- **AI-service and MCP observation:** AgentPot, AgentCapture, and
+  AgentProvocateur provide independent surfaces for model-API, tool, prompt,
+  and automated-agent behavior.
+- **Windows and SMB research:** IIS, Sysmon, SMB transaction evidence,
+  remote-desktop capture, and packet records are correlated without treating a
+  handshake or signature match as proof of exploitation.
+- **Evidence and intelligence:** native evidence is preserved before
+  deterministic reconciliation, hash-only reputation lookup, sanitized
+  intelligence export, or advisory triage.
 
 ## What stood out
 
@@ -132,16 +162,19 @@ reports. IP addresses and URLs are defanged in their output.
 ├── docs/
 │   ├── architecture.md
 │   ├── case-studies.md
+│   ├── deployed-projects.md
 │   ├── metrics.md
 │   ├── observed-hashes.md
 │   ├── reporting-examples.md
 │   ├── research-highlights.md
 │   └── safe-operations.md
-└── tools/
+├── tools/
     ├── README.md
     ├── cowrie_recent_transfers.py
     ├── dionaea_recent_captures.py
     └── h0neytr4p_recent_requests.py
+└── scripts/
+    └── verify-public-safe.sh
 ```
 
 ## Boundaries
@@ -157,12 +190,30 @@ See [Safe Operations](docs/safe-operations.md) and
 
 ## Upstream projects
 
-This work builds on T-Pot, Cowrie, Dionaea, and H0neytr4p. See
-[ACKNOWLEDGMENTS.md](ACKNOWLEDGMENTS.md) for official project links and
-attribution.
+This work builds on open-source projects maintained by the security community.
+Only projects that are deployed or materially adapted are included in the
+[deployed-project register](docs/deployed-projects.md) and
+[ACKNOWLEDGMENTS.md](ACKNOWLEDGMENTS.md). Repositories that were merely
+reviewed, rejected, or deferred are intentionally excluded.
 
-## Status and license
+## Publication safety gate
 
-This is a public working repository. Its contents will evolve as additional
-material is reviewed and sanitized. No open-source license has been selected;
-publication alone does not grant permission to reuse the code or documentation.
+The public repositories prohibit `.env` files of every kind, credentials,
+private keys, API keys, tokens, raw malware, captured credentials, packet
+captures, private infrastructure data, and unsanitized evidence. Run
+`scripts/verify-public-safe.sh` before every commit or push; the same gate runs
+in GitHub Actions.
+
+## Licensing
+
+This is a public working repository. Original software, scripts,
+configuration, and dashboard code authored for this project are licensed under
+the [Apache License 2.0](LICENSE). Original prose, reports, diagrams, tables,
+and research summaries are licensed under
+[Creative Commons Attribution 4.0](CONTENT-LICENSE.md).
+
+Those licenses apply only to material that NorCal Systems Research has
+authority to license. Every upstream project retains its own copyright,
+license, notices, and trademarks. See [THIRD_PARTY.md](THIRD_PARTY.md),
+[NOTICE](NOTICE), and [ACKNOWLEDGMENTS.md](ACKNOWLEDGMENTS.md) for the exact
+boundary. Publication does not relicense linked or adapted upstream projects.

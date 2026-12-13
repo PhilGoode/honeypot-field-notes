@@ -1,0 +1,21 @@
+# Copyright 2026 Phil Schuyler
+# SPDX-License-Identifier: Apache-2.0
+name: Public safety gate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Reject secrets and private configuration
+        run: sh scripts/verify-public-safe.sh
