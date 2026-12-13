@@ -25,7 +25,7 @@ Internet-facing honeypots. It combines real traffic measurements, selected
 indicators, evidence-led case studies, containment lessons, and small read-only
 tools that turn native sensor records into defensible summaries.
 
-| **114** active sensors | **124** monitored components | **12** deployment groups | **24 / 7** collection |
+| **120** active instances | **Passive observers** tracked separately | **12** deployment groups | **24 / 7** collection |
 |:---:|:---:|:---:|:---:|
 | Independently deployed decoys | Including passive observers | Geographic and functional groups | Reconciled daily reporting |
 
@@ -63,8 +63,8 @@ not lifetime totals or estimates of unique human attackers.
 
 | Program measure | Result |
 |---|---:|
-| Active honeypot and deception sensor instances | **114** |
-| Monitored components including passive observers | **124** |
+| Active honeypot, deception, and dedicated capture instances | **120** |
+| Passive observers and correlation components | **Tracked separately; exact recount pending** |
 | Distinct deployment groups | **12** |
 | Validated stages in the snapshot operating cycle | **14 / 14** |
 | Primary source-IP observations in that cycle | **3,846** |
