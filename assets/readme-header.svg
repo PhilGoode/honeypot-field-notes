@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-labelledby="title desc">
+  <title id="title">NorCal Systems Research Honeypot Field Notes</title>
+  <desc id="desc">A dark technical banner showing the evidence flow from public Internet traffic through isolated capture and preserved evidence to analysis.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071019"/>
+      <stop offset="0.55" stop-color="#0b1925"/>
+      <stop offset="1" stop-color="#071019"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#53a9ff"/>
+      <stop offset="1" stop-color="#4fe1d1"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#203446" stroke-width="1" opacity="0.38"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="300" rx="20" fill="url(#background)"/>
+  <rect width="1280" height="300" rx="20" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1278" height="298" rx="19" fill="none" stroke="#2b5370" stroke-width="2"/>
+  <rect x="0" y="0" width="8" height="300" rx="4" fill="url(#accent)"/>
+
+  <g transform="translate(64 52)">
+    <text x="0" y="18" fill="#4fe1d1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="700" letter-spacing="4">NORCAL SYSTEMS RESEARCH</text>
+    <text x="0" y="85" fill="#f3f7fa" font-family="Inter, system-ui, sans-serif" font-size="55" font-weight="760" letter-spacing="-2">HONEYPOT FIELD NOTES</text>
+    <text x="0" y="124" fill="#a7b6c3" font-family="Inter, system-ui, sans-serif" font-size="21">Evidence-led observation of hostile Internet traffic</text>
+    <text x="0" y="168" fill="#778a9a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">OBSERVE  /  PRESERVE  /  ANALYZE  /  PUBLISH WITH LIMITS</text>
+  </g>
+
+  <g transform="translate(790 62)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+    <path d="M44 82H138M178 82H272M312 82H406" stroke="url(#accent)" stroke-width="2" stroke-dasharray="7 7" opacity="0.75"/>
+    <g fill="#0d1924" stroke="#2b5370" stroke-width="2">
+      <rect x="0" y="42" width="84" height="80" rx="12"/>
+      <rect x="134" y="42" width="84" height="80" rx="12"/>
+      <rect x="268" y="42" width="84" height="80" rx="12"/>
+      <rect x="402" y="42" width="84" height="80" rx="12"/>
+    </g>
+    <g fill="#53a9ff" font-size="12" font-weight="700" text-anchor="middle">
+      <text x="42" y="77">PUBLIC</text><text x="42" y="96">TRAFFIC</text>
+      <text x="176" y="77">ISOLATED</text><text x="176" y="96">CAPTURE</text>
+      <text x="310" y="77">PRESERVED</text><text x="310" y="96">EVIDENCE</text>
+      <text x="444" y="77">BOUNDED</text><text x="444" y="96">FINDINGS</text>
+    </g>
+    <g fill="#72dea7">
+      <circle cx="42" cy="143" r="4"/><circle cx="176" cy="143" r="4"/><circle cx="310" cy="143" r="4"/><circle cx="444" cy="143" r="4"/>
+    </g>
+    <text x="0" y="181" fill="#778a9a" font-size="12">CAPTURE-FIRST DEFENSIVE RESEARCH</text>
+  </g>
+</svg>

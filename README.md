@@ -1,19 +1,48 @@
-# Honeypot Field Notes
+<p align="center">
+  <img src="assets/readme-header.svg" width="100%" alt="NorCal Systems Research Honeypot Field Notes — evidence-led Internet threat research">
+</p>
 
-[NorCal Systems Research](https://philgoode.github.io/) ·
-[Research Blog](https://norcalsystems.org/) ·
-[Public technical overview](https://philgoode.github.io/assets/NorCal_Honeypot_Threat_Intelligence_Sanitized_2026-12-13.pdf) ·
-[Deployed open-source projects](docs/deployed-projects.md) ·
-[Licensing](#licensing)
+<h1 align="center">Honeypot Field Notes</h1>
 
-What actually reaches an exposed SSH, Telnet, SMB, HTTP, or HTTPS service—and
-how can it be studied without turning the sensor into a launch point?
+<p align="center">
+  <strong>What actually reaches exposed Internet services—and what does the evidence really prove?</strong>
+</p>
+
+<p align="center">
+  <a href="https://github.com/PhilGoode/honeypot-field-notes/actions/workflows/public-safety.yml"><img src="https://github.com/PhilGoode/honeypot-field-notes/actions/workflows/public-safety.yml/badge.svg" alt="Public safety gate"></a>
+</p>
+
+<p align="center">
+  <a href="https://philgoode.github.io/">Program overview</a> ·
+  <a href="https://norcalsystems.org/">Research journal</a> ·
+  <a href="https://philgoode.github.io/assets/NorCal_Honeypot_Threat_Intelligence_Sanitized_2026-12-13.pdf">Public technical report</a> ·
+  <a href="docs/deployed-projects.md">Open-source credits</a> ·
+  <a href="#licensing">Licensing</a>
+</p>
 
 This repository publishes sanitized observations from isolated,
-internet-facing honeypots. It combines real traffic measurements, selected
-indicators, short case studies, containment lessons, and small read-only tools
-for turning sensor logs into defensible summaries.
+Internet-facing honeypots. It combines real traffic measurements, selected
+indicators, evidence-led case studies, containment lessons, and small read-only
+tools that turn native sensor records into defensible summaries.
 
+| **114** active sensors | **124** monitored components | **12** deployment groups | **24 / 7** collection |
+|:---:|:---:|:---:|:---:|
+| Independently deployed decoys | Including passive observers | Geographic and functional groups | Reconciled daily reporting |
+
+## Start here
+
+| Area | What it contains |
+|---|---|
+| [Architecture](docs/architecture.md) | Collection boundaries, isolation, and evidence flow |
+| [Case studies](docs/case-studies.md) | Focused investigations with explicit evidentiary limits |
+| [Research highlights](docs/research-highlights.md) | Selected findings across protocols and sensor families |
+| [Metrics](docs/metrics.md) | How public measurements and totals were derived |
+| [Observed hashes](docs/observed-hashes.md) | Selected SHA-256 indicators with sanitized context |
+| [Reporting tools](tools/README.md) | Dependency-free, read-only utilities and usage examples |
+| [Safe operations](docs/safe-operations.md) | Defensive handling and publication boundaries |
+| [Upstream projects](docs/deployed-projects.md) | Repositories that are deployed or materially adapted |
+
+> [!NOTE]
 > **Independent research disclosure.** I am an independent private researcher
 > and do not hold professional cybersecurity certifications. This repository
 > reports observations from systems I operate and is shared for defensive
@@ -21,6 +50,7 @@ for turning sensor logs into defensible summaries.
 > projects, vendors, hosting providers, or intelligence services referenced
 > here is implied.
 
+> [!IMPORTANT]
 > **Defensive research only.** No raw malware, credentials, private sensor
 > addresses, notification secrets, or live infrastructure details are stored
 > here.
@@ -156,9 +186,15 @@ reports. IP addresses and URLs are defanged in their output.
 
 ```text
 .
+├── assets/
+│   └── readme-header.svg
 ├── ACKNOWLEDGMENTS.md
+├── CONTENT-LICENSE.md
+├── LICENSE
+├── NOTICE
 ├── README.md
 ├── SECURITY.md
+├── THIRD_PARTY.md
 ├── docs/
 │   ├── architecture.md
 │   ├── case-studies.md
