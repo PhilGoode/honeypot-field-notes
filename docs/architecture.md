@@ -35,6 +35,11 @@ flowchart TB
         VPSNet -. deny new outbound .-> Blocked[VPS egress blocked]
     end
 
+    subgraph CloudEdge[Independent cloud-edge deception]
+        AgentGamesA[Autonomous-agent game surface A] --> LedgerA[(Durable event ledger)]
+        AgentGamesB[Autonomous-agent game surface B] --> LedgerB[(Durable event ledger)]
+    end
+
     CaptureDisk --> Reporting[Read-only reporting]
     VPSCowrie --> Reporting
     VPSDionaea --> Reporting
@@ -43,6 +48,8 @@ flowchart TB
     ADB --> Reporting
     Log4Shell --> Reporting
     Aux --> Reporting
+    LedgerA --> Reporting
+    LedgerB --> Reporting
 
     Admin[Separate authenticated management path] --> Reporting
     Reporting --> Review{Human review}
@@ -113,6 +120,13 @@ The display layer is deliberately not the evidence ledger. A plotted point or
 dashboard row means that a normalized event was indexed; capture, archive,
 reputation lookup, sandbox analysis, and public reporting remain separate
 states.
+
+Two cloud-edge autonomous-agent game surfaces provide an additional comparison
+outside the normal VPS sensor plane. They retain milestone progression,
+session timing, edge metadata, and completed sequences in separate durable
+ledgers. A private relay reads bounded evidence exports into the investigative
+dashboard. Explicit operator acceptance records are labeled and excluded from
+genuine external totals rather than deleted.
 
 ## Data path
 

@@ -89,6 +89,11 @@ as separate honeypots. Passive observers are reported separately.
 - **AI-service and MCP observation:** AgentPot, AgentCapture, and
   AgentProvocateur provide independent surfaces for model-API, tool, prompt,
   and automated-agent behavior.
+- **Autonomous-agent game telemetry:** adapted TuringPot deployments at two
+  independent cloud edges record checkpoint progression, session timing,
+  client metadata, and completed puzzle sequences in durable evidence ledgers.
+  Operator acceptance runs remain visible but are excluded from genuine
+  external-activity totals.
 - **Windows and SMB research:** IIS, Sysmon, SMB transaction evidence,
   remote-desktop capture, and packet records are correlated without treating a
   handshake or signature match as proof of exploitation.

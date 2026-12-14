@@ -22,6 +22,7 @@ redistribute the source trees of the projects listed below.
 | LiveWire honeypot | [HelgeSverre/livewire-honeypot](https://github.com/HelgeSverre/livewire-honeypot) | Upstream collector with original bounded-retention and analyst-view additions |
 | AgentCapture | [Tcotl/AgentCapture](https://github.com/Tcotl/AgentCapture) | Constrained deployment |
 | AgentProvocateur | [HackingLZ/AgentProvocateur](https://github.com/HackingLZ/AgentProvocateur) | Constrained deployment |
+| TuringPot | [tracebit-com/turingpot](https://github.com/tracebit-com/turingpot) | Upstream autonomous-agent game logic beneath original durable-retention, relay, and dashboard work |
 | Canarytokens | [thinkst/canarytokens](https://github.com/thinkst/canarytokens) | Deployed tripwire service |
 | OpenCanary | [thinkst/opencanary](https://github.com/thinkst/opencanary) | Deployed sensor |
 | PyRDP | [GoSecure/pyrdp](https://github.com/GoSecure/pyrdp) | Isolated deployment |

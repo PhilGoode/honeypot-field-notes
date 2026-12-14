@@ -18,6 +18,7 @@ placed on a future-work list do not appear here.
 | [LiveWire honeypot](https://github.com/HelgeSverre/livewire-honeypot) | Request bodies, uploads, and content-addressed retention | Materially adapted |
 | [AgentCapture](https://github.com/Tcotl/AgentCapture) | Autonomous-agent deception and prompt/tool evidence | Constrained deployment |
 | [AgentProvocateur](https://github.com/HackingLZ/AgentProvocateur) | Multi-protocol AI-agent lure | Constrained deployment |
+| [TuringPot](https://github.com/tracebit-com/turingpot) | Autonomous-agent game checkpoints and sequence telemetry at independent cloud edges | Materially adapted, dual deployment |
 | [Canarytokens](https://github.com/thinkst/canarytokens) | Controlled tripwires | Deployed |
 | [OpenCanary](https://github.com/thinkst/opencanary) | Lightweight service deception | Deployed |
 | [PyRDP](https://github.com/GoSecure/pyrdp) | Remote-desktop session capture | Isolated deployment |

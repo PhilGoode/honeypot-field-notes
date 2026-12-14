@@ -51,6 +51,10 @@ were only reviewed, rejected, or deferred are intentionally excluded.
   autonomous-agent deception surface used under constrained operating controls.
 - [AgentProvocateur](https://github.com/HackingLZ/AgentProvocateur) provides a
   separate multi-protocol AI-agent lure with a private management view.
+- [TuringPot](https://github.com/tracebit-com/turingpot), maintained by
+  Tracebit, is the foundation of two independently hosted autonomous-agent
+  game surfaces. The local adaptation adds durable evidence retention,
+  explicit owner-test labeling, and a private comparative dashboard.
 
 ## Intelligence organization
 
